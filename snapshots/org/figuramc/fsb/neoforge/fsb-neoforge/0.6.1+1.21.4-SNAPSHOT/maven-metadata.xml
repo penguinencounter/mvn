@@ -3,33 +3,33 @@
   <groupId>org.figuramc.fsb.neoforge</groupId>
   <artifactId>fsb-neoforge</artifactId>
   <versioning>
-    <lastUpdated>20261229034041</lastUpdated>
+    <lastUpdated>20261229073034</lastUpdated>
     <snapshot>
-      <timestamp>20261229.034041</timestamp>
-      <buildNumber>9</buildNumber>
+      <timestamp>20261229.073034</timestamp>
+      <buildNumber>10</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
+        <classifier>component</classifier>
+        <extension>jar</extension>
+        <value>0.6.1+1.21.4-20261229.073034-10</value>
+        <updated>20261229073034</updated>
+      </snapshotVersion>
+      <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.6.1+1.21.4-20261229.034041-9</value>
-        <updated>20261229034041</updated>
+        <value>0.6.1+1.21.4-20261229.073034-10</value>
+        <updated>20261229073034</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.6.1+1.21.4-20261229.034041-9</value>
-        <updated>20261229034041</updated>
+        <value>0.6.1+1.21.4-20261229.073034-10</value>
+        <updated>20261229073034</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.6.1+1.21.4-20261229.034041-9</value>
-        <updated>20261229034041</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <classifier>component</classifier>
-        <extension>jar</extension>
-        <value>0.6.1+1.21.4-20261229.034041-9</value>
-        <updated>20261229034041</updated>
+        <value>0.6.1+1.21.4-20261229.073034-10</value>
+        <updated>20261229073034</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
