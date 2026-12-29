@@ -1,0 +1,103 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.figuramc.fsb",
+    "module": "fsb-api",
+    "version": "0.6.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.mojang",
+          "module": "brigadier",
+          "version": {
+            "requires": "1.0.17"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.8.0"
+          }
+        },
+        {
+          "group": "com.google.guava",
+          "module": "guava",
+          "version": {
+            "requires": "21.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "fsb-api-0.6.1-SNAPSHOT.jar",
+          "url": "fsb-api-0.6.1-SNAPSHOT.jar",
+          "size": 75740,
+          "sha512": "e857d760e8d59b959b78a5ae53e157830330720d6a711ffb83d46f2f71eb1aba38416d8d6ab8f2b396ec6c2f937ff000acb91e740d3cf692353a80c860a9784f",
+          "sha256": "2e0bc55b7dcb49fb848a58b538b304196108fa12136c093abe002661245729e8",
+          "sha1": "d287fee7922d6ad7dbfc2babba464e3314f931a2",
+          "md5": "90bbb0041ffd509c756776e779b10807"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fsb-api-0.6.1-SNAPSHOT.jar",
+          "url": "fsb-api-0.6.1-SNAPSHOT.jar",
+          "size": 75740,
+          "sha512": "e857d760e8d59b959b78a5ae53e157830330720d6a711ffb83d46f2f71eb1aba38416d8d6ab8f2b396ec6c2f937ff000acb91e740d3cf692353a80c860a9784f",
+          "sha256": "2e0bc55b7dcb49fb848a58b538b304196108fa12136c093abe002661245729e8",
+          "sha1": "d287fee7922d6ad7dbfc2babba464e3314f931a2",
+          "md5": "90bbb0041ffd509c756776e779b10807"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fsb-api-0.6.1-SNAPSHOT-sources.jar",
+          "url": "fsb-api-0.6.1-SNAPSHOT-sources.jar",
+          "size": 37003,
+          "sha512": "bee3b8a29d261a69958ca0b4a936a4cf2cab110e374be4227704d99145ead4617a3202c459d6236a45e811c85ed93e9166200ea34399ad65cfba57ff9af3135b",
+          "sha256": "20968647a1deb8f9c8aa0523771435711f3c48f784037b9c1234009a56fc0816",
+          "sha1": "bb527026d5cd3af52d8d76e514f356615473744d",
+          "md5": "0cf7fcdd0a144821ab18d24a02b22290"
+        }
+      ]
+    }
+  ]
+}

@@ -3,32 +3,32 @@
   <groupId>org.figuramc.fsb</groupId>
   <artifactId>fsb-server-api</artifactId>
   <versioning>
-    <lastUpdated>20261229000254</lastUpdated>
+    <lastUpdated>20261229002811</lastUpdated>
     <snapshot>
-      <timestamp>20261229.000254</timestamp>
-      <buildNumber>7</buildNumber>
+      <timestamp>20261229.002811</timestamp>
+      <buildNumber>8</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.6.1-20261229.000254-7</value>
-        <updated>20261229000254</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>jar</extension>
-        <value>0.6.1-20261229.000254-7</value>
-        <updated>20261229000254</updated>
+        <value>0.6.1-20261229.002811-8</value>
+        <updated>20261229002811</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>module</extension>
-        <value>0.6.1-20261229.000254-7</value>
-        <updated>20261229000254</updated>
+        <value>0.6.1-20261229.002811-8</value>
+        <updated>20261229002811</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.6.1-20261229.000254-7</value>
-        <updated>20261229000254</updated>
+        <value>0.6.1-20261229.002811-8</value>
+        <updated>20261229002811</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <classifier>sources</classifier>
+        <extension>jar</extension>
+        <value>0.6.1-20261229.002811-8</value>
+        <updated>20261229002811</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
