@@ -3,33 +3,33 @@
   <groupId>org.figuramc.fsb.common</groupId>
   <artifactId>fsb-common-intermediary</artifactId>
   <versioning>
-    <lastUpdated>20261230001157</lastUpdated>
+    <lastUpdated>20261230002728</lastUpdated>
     <snapshot>
-      <timestamp>20261230.001157</timestamp>
-      <buildNumber>14</buildNumber>
+      <timestamp>20261230.002728</timestamp>
+      <buildNumber>15</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <classifier>fat</classifier>
         <extension>jar</extension>
-        <value>0.6.1+1.20.6-20261230.001157-14</value>
-        <updated>20261230001157</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>jar</extension>
-        <value>0.6.1+1.20.6-20261230.001157-14</value>
-        <updated>20261230001157</updated>
+        <value>0.6.1+1.20.6-20261230.002728-15</value>
+        <updated>20261230002728</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.6.1+1.20.6-20261230.001157-14</value>
-        <updated>20261230001157</updated>
+        <value>0.6.1+1.20.6-20261230.002728-15</value>
+        <updated>20261230002728</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.6.1+1.20.6-20261230.001157-14</value>
-        <updated>20261230001157</updated>
+        <value>0.6.1+1.20.6-20261230.002728-15</value>
+        <updated>20261230002728</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <classifier>fat</classifier>
+        <extension>jar</extension>
+        <value>0.6.1+1.20.6-20261230.002728-15</value>
+        <updated>20261230002728</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
