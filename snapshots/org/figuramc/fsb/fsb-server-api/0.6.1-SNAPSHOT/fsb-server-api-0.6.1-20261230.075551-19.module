@@ -1,0 +1,80 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "org.figuramc.fsb",
+    "module": "fsb-server-api",
+    "version": "0.6.1-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "fsb-server-api-0.6.1-SNAPSHOT.jar",
+          "url": "fsb-server-api-0.6.1-SNAPSHOT.jar",
+          "size": 29745,
+          "sha512": "e9f6528b17e576c6a865ad5c99d6f530ee1b8a7a0882eea47524f68b92510343587e8086258d500932e77452c2851bae2891d95d27351ea76b7131e10437e073",
+          "sha256": "5d5dfdaa8368d0b7d051cebcab35c5eeff879cf79dd4108a9a12a96bdce05568",
+          "sha1": "8a07604c41db3d2e13924a22eb6fbddbd1ea86c0",
+          "md5": "461cca962bdbc7e60d5b256b01a71b37"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fsb-server-api-0.6.1-SNAPSHOT.jar",
+          "url": "fsb-server-api-0.6.1-SNAPSHOT.jar",
+          "size": 29745,
+          "sha512": "e9f6528b17e576c6a865ad5c99d6f530ee1b8a7a0882eea47524f68b92510343587e8086258d500932e77452c2851bae2891d95d27351ea76b7131e10437e073",
+          "sha256": "5d5dfdaa8368d0b7d051cebcab35c5eeff879cf79dd4108a9a12a96bdce05568",
+          "sha1": "8a07604c41db3d2e13924a22eb6fbddbd1ea86c0",
+          "md5": "461cca962bdbc7e60d5b256b01a71b37"
+        }
+      ]
+    },
+    {
+      "name": "sourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "fsb-server-api-0.6.1-SNAPSHOT-sources.jar",
+          "url": "fsb-server-api-0.6.1-SNAPSHOT-sources.jar",
+          "size": 14166,
+          "sha512": "ff483b026b6f981f6f5ab6a36a3888ac6c7accdee06b622a4552a8616a8ed9550a9bf0efc12c853b63354ffbb5da89d1dc67e5dd5c540ee239e59f77a214d4f2",
+          "sha256": "2440c9dc6a550b955842e1cca9017ec220907bc2be0a04bf773b03136d77d042",
+          "sha1": "8c1ffa16c7157571c0100e29aea0fd0b69bff357",
+          "md5": "740137ee176b0ac32ebe99e8205f777d"
+        }
+      ]
+    }
+  ]
+}
