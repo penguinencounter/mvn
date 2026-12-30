@@ -3,33 +3,33 @@
   <groupId>org.figuramc.fsb.fabric</groupId>
   <artifactId>fsb-fabric</artifactId>
   <versioning>
-    <lastUpdated>20261230032112</lastUpdated>
+    <lastUpdated>20261230061911</lastUpdated>
     <snapshot>
-      <timestamp>20261230.032112</timestamp>
-      <buildNumber>17</buildNumber>
+      <timestamp>20261230.061911</timestamp>
+      <buildNumber>18</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <classifier>sources</classifier>
-        <extension>jar</extension>
-        <value>0.6.1+1.18.2-20261230.032112-17</value>
-        <updated>20261230032112</updated>
+        <extension>pom</extension>
+        <value>0.6.1+1.18.2-20261230.061911-18</value>
+        <updated>20261230061911</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>0.6.1+1.18.2-20261230.032112-17</value>
-        <updated>20261230032112</updated>
+        <value>0.6.1+1.18.2-20261230.061911-18</value>
+        <updated>20261230061911</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <classifier>sources</classifier>
+        <extension>jar</extension>
+        <value>0.6.1+1.18.2-20261230.061911-18</value>
+        <updated>20261230061911</updated>
       </snapshotVersion>
       <snapshotVersion>
         <classifier>component</classifier>
         <extension>jar</extension>
-        <value>0.6.1+1.18.2-20261230.032112-17</value>
-        <updated>20261230032112</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>pom</extension>
-        <value>0.6.1+1.18.2-20261230.032112-17</value>
-        <updated>20261230032112</updated>
+        <value>0.6.1+1.18.2-20261230.061911-18</value>
+        <updated>20261230061911</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
