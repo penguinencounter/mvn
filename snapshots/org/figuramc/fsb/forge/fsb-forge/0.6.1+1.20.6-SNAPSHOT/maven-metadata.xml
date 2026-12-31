@@ -3,33 +3,33 @@
   <groupId>org.figuramc.fsb.forge</groupId>
   <artifactId>fsb-forge</artifactId>
   <versioning>
-    <lastUpdated>20261230075551</lastUpdated>
+    <lastUpdated>20261231005524</lastUpdated>
     <snapshot>
-      <timestamp>20261230.075551</timestamp>
-      <buildNumber>19</buildNumber>
+      <timestamp>20261231.005524</timestamp>
+      <buildNumber>20</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
-        <classifier>component</classifier>
-        <extension>jar</extension>
-        <value>0.6.1+1.20.6-20261230.075551-19</value>
-        <updated>20261230075551</updated>
-      </snapshotVersion>
-      <snapshotVersion>
-        <extension>jar</extension>
-        <value>0.6.1+1.20.6-20261230.075551-19</value>
-        <updated>20261230075551</updated>
-      </snapshotVersion>
-      <snapshotVersion>
         <classifier>sources</classifier>
         <extension>jar</extension>
-        <value>0.6.1+1.20.6-20261230.075551-19</value>
-        <updated>20261230075551</updated>
+        <value>0.6.1+1.20.6-20261231.005524-20</value>
+        <updated>20261231005524</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <classifier>component</classifier>
+        <extension>jar</extension>
+        <value>0.6.1+1.20.6-20261231.005524-20</value>
+        <updated>20261231005524</updated>
+      </snapshotVersion>
+      <snapshotVersion>
+        <extension>jar</extension>
+        <value>0.6.1+1.20.6-20261231.005524-20</value>
+        <updated>20261231005524</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>0.6.1+1.20.6-20261230.075551-19</value>
-        <updated>20261230075551</updated>
+        <value>0.6.1+1.20.6-20261231.005524-20</value>
+        <updated>20261231005524</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
